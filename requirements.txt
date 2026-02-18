@@ -1,0 +1,12 @@
+pandas
+numpy
+python-dotenv
+openai
+langchain
+flask
+flask-cors
+python-dateutil
+plotly
+matplotlib
+seaborn
+scikit-learn
